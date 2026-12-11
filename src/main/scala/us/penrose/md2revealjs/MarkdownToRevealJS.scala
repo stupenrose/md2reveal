@@ -48,7 +48,7 @@ object MarkdownToRevealJS extends App {
 
     val template = IOUtils.toString(getClass.getResourceAsStream("template.html"))
 
-    val markdown = FileUtils.readFileToString(inputPath, Charset.forName("ASCII"))
+    val markdown = FileUtils.readFileToString(inputPath, Charset.forName("UTF8"))
     
     val parser = Parser.builder().build();
     
